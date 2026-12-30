@@ -1,0 +1,16 @@
+node_modules/
+*.log
+.DS_Store
+# runtime state / secrets never belong in the repo
+urnetwork.json
+api-token
+state.json
+*.bak
+*.orig
+tests/tmp/
+tests/fixtures/*.key
+tests/fixtures/*.crt
+tests/fixtures/*.pem
+
+# local scratch/backup tooling metadata
+.opencode-backup.json

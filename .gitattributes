@@ -1,0 +1,2 @@
+# Bash launchers and installers must keep LF endings on every checkout.
+*.sh text eol=lf
